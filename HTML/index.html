@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>USTEPUP - Trang chủ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="../CSS/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body data-page="home">
+    <nav class="navbar navbar-expand-lg navbar-light py-3">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">USTEPUP</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto gap-3 align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" data-nav="home" href="index.html"
+                >Trang chủ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="products" href="products.html"
+                >Sản phẩm</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="about" href="about.html"
+                >Giới thiệu</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="contact" href="contact.html"
+                >Liên hệ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="login" href="login.html"
+                >Tài khoản</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html"
+                >Giỏ hàng <span class="badge-cart" data-cart-count>0</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="hero-card">
+              <p class="section-label">Mỗi bước chân đều đáng giá</p>
+              <h1 class="hero-title">
+                Sneaker êm ái cho phố thị và cuối tuần.
+              </h1>
+              <p class="text-muted">
+                Chất liệu cao cấp, đệm ấm và form đẹp hiện đại. Khám phá bộ sưu
+                tập mới nhất.
+              </p>
+              <div class="d-flex gap-3 mt-4">
+                <a class="hero-cta" href="products.html">Khám phá bộ sưu tập</a>
+                <a class="hero-cta outline" href="product.html?id=sku-001"
+                  >Xem nổi bật</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img src="../IMG/shoes2.webp" alt="Hero shoe" class="img-fluid" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <p class="section-label">Khám phá bộ sưu tập</p>
+            <h2>Lựa chọn cho mọi phong cách</h2>
+          </div>
+          <a class="btn btn-outline-dark" href="products.html">Xem tất cả</a>
+        </div>
+        <div class="collection-grid">
+          <div class="collection-card">
+            <img src="../IMG/shoes1.jpg" alt="Runner" class="img-fluid mb-3" />
+            <h5>Skyline Runner</h5>
+            <p class="text-muted">Nhẹ, thoáng khí, đàn hồi.</p>
+            <a href="product.html?id=sku-004" class="btn btn-accent">Xem</a>
+          </div>
+          <div class="collection-card">
+            <img src="../IMG/shoes2.webp" alt="Street" class="img-fluid mb-3" />
+            <h5>Street Canvas</h5>
+            <p class="text-muted">Cổ điển, hỗ trợ hiện đại.</p>
+            <a href="product.html?id=sku-006" class="btn btn-accent">Xem</a>
+          </div>
+          <div class="collection-card">
+            <img src="../IMG/shoes3.jpg" alt="Trail" class="img-fluid mb-3" />
+            <h5>Trail Fade</h5>
+            <p class="text-muted">Bám tốt cho địa hình.</p>
+            <a href="product.html?id=sku-005" class="btn btn-accent">Xem</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <p class="section-label">Bán chạy</p>
+            <h2>Lựa chọn được yêu thích</h2>
+          </div>
+          <span class="tag">Hàng mới mỗi tuần</span>
+        </div>
+        <div class="row g-4">
+          <div
+            class="col-md-6 col-lg-3"
+            data-product-card
+            data-product
+            data-id="sku-001"
+            data-name="Cloud Low"
+            data-price="2350000"
+            data-image="../IMG/shoes4.jpg"
+          >
+            <div class="product-card">
+              <img src="../IMG/shoes4.jpg" alt="Cloud Low" />
+              <h6 class="mt-3">Cloud Low</h6>
+              <p class="text-muted">Êm ái mỗi ngày</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">2.350.000đ</span>
+                <button class="btn btn-sm btn-outline-dark" data-add-to-cart>
+                  Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-3"
+            data-product-card
+            data-product
+            data-id="sku-002"
+            data-name="Metro Rise"
+            data-price="2590000"
+            data-image="../IMG/shoes5.webp"
+          >
+            <div class="product-card">
+              <img src="../IMG/shoes5.webp" alt="Metro Rise" />
+              <h6 class="mt-3">Metro Rise</h6>
+              <p class="text-muted">Phố thị, cá tính</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">2.590.000đ</span>
+                <button class="btn btn-sm btn-outline-dark" data-add-to-cart>
+                  Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-3"
+            data-product-card
+            data-product
+            data-id="sku-003"
+            data-name="Daybreak"
+            data-price="2190000"
+            data-image="../IMG/shoes6.jpg"
+          >
+            <div class="product-card">
+              <img src="../IMG/shoes6.jpg" alt="Daybreak" />
+              <h6 class="mt-3">Daybreak</h6>
+              <p class="text-muted">Đệm êm cho bước dài</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">2.190.000đ</span>
+                <button class="btn btn-sm btn-outline-dark" data-add-to-cart>
+                  Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-3"
+            data-product-card
+            data-product
+            data-id="sku-004"
+            data-name="Studio Flow"
+            data-price="2390000"
+            data-image="../IMG/shoes1.jpg"
+          >
+            <div class="product-card">
+              <img src="../IMG/shoes1.jpg" alt="Studio Flow" />
+              <h6 class="mt-3">Studio Flow</h6>
+              <p class="text-muted">Ổn định, dễ tập luyện</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">2.390.000đ</span>
+                <button class="btn btn-sm btn-outline-dark" data-add-to-cart>
+                  Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="comfort-panel">
+          <div class="row align-items-center">
+            <div class="col-lg-6">
+              <p class="section-label">Êm ái có thể cảm nhận</p>
+              <h2>Hạ cánh mềm mỗi bước chân.</h2>
+              <p class="text-muted">
+                Đế foam mềm và thân giày thoáng khí giúp bạn đi từ sáng đến tối.
+              </p>
+              <a href="products.html" class="btn btn-accent"
+                >Tìm đôi hợp nhất</a
+              >
+            </div>
+            <div class="col-lg-6 text-center">
+              <img src="../IMG/shoes2.webp" alt="Comfort" class="img-fluid" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <p class="section-label">Được tin dùng bởi bạn</p>
+            <h2>Chuyện kể cộng đồng</h2>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="testimonial">
+              <p>"Đi êm như mây, form rất vừa chân."</p>
+              <div class="d-flex align-items-center gap-3 mt-3">
+                <img src="../IMG/avatar-1.svg" alt="customer" width="48" />
+                <div>
+                  <strong>Minh K.</strong>
+                  <div class="small">Runner</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testimonial">
+              <p>"Thiết kế gọn gàng, đệm rất tốt."</p>
+              <div class="d-flex align-items-center gap-3 mt-3">
+                <img src="../IMG/avatar-2.svg" alt="customer" width="48" />
+                <div>
+                  <strong>Quỳnh P.</strong>
+                  <div class="small">Designer</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testimonial">
+              <p>"Đi du lịch cả ngày vẫn thoải mái."</p>
+              <div class="d-flex align-items-center gap-3 mt-3">
+                <img src="../IMG/avatar-3.svg" alt="customer" width="48" />
+                <div>
+                  <strong>An T.</strong>
+                  <div class="small">Creator</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <img
+              src="../IMG/store.jpg"
+              alt="Store"
+              class="img-fluid rounded-4 shadow"
+            />
+          </div>
+          <div class="col-lg-6">
+            <div class="newsletter">
+              <p class="section-label">Theo dõi bản tin</p>
+              <h3>Đăng ký nhận tin hằng tuần</h3>
+              <p class="text-muted">
+                Nhận thông tin mở bán sớm và ưu đãi thành viên.
+              </p>
+              <form class="d-flex gap-2">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Nhập email"
+                />
+                <button class="btn btn-accent" type="submit">Nhận tin</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5>USTEPUP</h5>
+            <p>Giày êm ái, đi thật dễ.</p>
+          </div>
+          <div class="col-md-2">
+            <h6>Mua sắm</h6>
+            <ul class="list-unstyled">
+              <li><a href="products.html">Tất cả sản phẩm</a></li>
+              <li><a href="product.html">Nổi bật</a></li>
+              <li><a href="cart.html">Giỏ hàng</a></li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <h6>Thương hiệu</h6>
+            <ul class="list-unstyled">
+              <li><a href="about.html">Giới thiệu</a></li>
+              <li><a href="contact.html">Liên hệ</a></li>
+              <li><a href="login.html">Tài khoản</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Hỗ trợ</h6>
+            <p>Thứ 2 - Thứ 6: 9:00 - 18:00</p>
+            <p>support@ustepup.com</p>
+          </div>
+        </div>
+        <div class="text-center mt-4 small">
+          2026 USTEPUP. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/jquery.min.js"></script>
+    <script src="../JS/bootstrap.bundle.min.js"></script>
+    <script src="../JS/products-data.js"></script>
+    <script src="../JS/main.js"></script>
+  </body>
+</html>

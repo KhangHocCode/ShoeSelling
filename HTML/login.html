@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>USTEPUP - Tài khoản</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="../CSS/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body data-page="login">
+    <nav class="navbar navbar-expand-lg navbar-light py-3">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">USTEPUP</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto gap-3 align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" data-nav="home" href="index.html"
+                >Trang chủ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="products" href="products.html"
+                >Sản phẩm</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="about" href="about.html"
+                >Giới thiệu</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="contact" href="contact.html"
+                >Liên hệ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="login" href="login.html"
+                >Tài khoản</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html"
+                >Giỏ hàng <span class="badge-cart" data-cart-count>0</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="section pt-4">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <p class="section-label">Chào mừng trở lại</p>
+            <h1>Đăng nhập tài khoản</h1>
+            <p class="text-muted">
+              Theo dõi đơn hàng, lưu sản phẩm và thanh toán nhanh.
+            </p>
+            <img src="../IMG/shoes1.jpg" alt="Account" class="img-fluid mt-4" />
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <span class="badge-soft">Theo dõi đơn hàng</span>
+              <span class="badge-soft">Lưu kích cỡ yêu thích</span>
+              <span class="badge-soft">Ưu đãi độc quyền</span>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card-soft">
+              <ul
+                class="nav nav-pills auth-tabs mb-3"
+                id="authTabs"
+                role="tablist"
+              >
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active"
+                    id="login-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#login-pane"
+                    type="button"
+                    role="tab"
+                  >
+                    Đăng nhập
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="register-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#register-pane"
+                    type="button"
+                    role="tab"
+                  >
+                    Tạo tài khoản
+                  </button>
+                </li>
+              </ul>
+              <div class="tab-content">
+                <div
+                  class="tab-pane fade show active"
+                  id="login-pane"
+                  role="tabpanel"
+                >
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="you@example.com"
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Mật khẩu</label>
+                    <input
+                      type="password"
+                      class="form-control"
+                      placeholder="******"
+                    />
+                  </div>
+                  <button class="btn btn-accent w-100">Đăng nhập</button>
+                  <div class="text-center mt-3">
+                    <a href="#">Quên mật khẩu?</a>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="register-pane" role="tabpanel">
+                  <div class="mb-3">
+                    <label class="form-label">Họ tên</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Họ tên"
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="you@example.com"
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Mật khẩu</label>
+                    <input
+                      type="password"
+                      class="form-control"
+                      placeholder="Tạo mật khẩu"
+                    />
+                  </div>
+                  <button class="btn btn-accent w-100">Tạo tài khoản</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5>USTEPUP</h5>
+            <p>Giày êm ái, đi thật dễ.</p>
+          </div>
+          <div class="col-md-2">
+            <h6>Mua sắm</h6>
+            <ul class="list-unstyled">
+              <li><a href="products.html">Tất cả sản phẩm</a></li>
+              <li><a href="product.html">Nổi bật</a></li>
+              <li><a href="cart.html">Giỏ hàng</a></li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <h6>Thương hiệu</h6>
+            <ul class="list-unstyled">
+              <li><a href="about.html">Giới thiệu</a></li>
+              <li><a href="contact.html">Liên hệ</a></li>
+              <li><a href="login.html">Tài khoản</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Hỗ trợ</h6>
+            <p>Thứ 2 - Thứ 6: 9:00 - 18:00</p>
+            <p>support@ustepup.com</p>
+          </div>
+        </div>
+        <div class="text-center mt-4 small">
+          2026 USTEPUP. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/jquery.min.js"></script>
+    <script src="../JS/bootstrap.bundle.min.js"></script>
+    <script src="../JS/products-data.js"></script>
+    <script src="../JS/main.js"></script>
+  </body>
+</html>

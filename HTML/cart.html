@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>USTEPUP - Giỏ hàng</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="../CSS/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body data-page="cart">
+    <nav class="navbar navbar-expand-lg navbar-light py-3">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">USTEPUP</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto gap-3 align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" data-nav="home" href="index.html"
+                >Trang chủ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="products" href="products.html"
+                >Sản phẩm</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="about" href="about.html"
+                >Giới thiệu</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="contact" href="contact.html"
+                >Liên hệ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-nav="login" href="login.html"
+                >Tài khoản</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html"
+                >Giỏ hàng <span class="badge-cart" data-cart-count>0</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="section pt-4">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <p class="section-label">Giỏ hàng</p>
+            <h2>Sản phẩm đã chọn</h2>
+          </div>
+          <a class="btn btn-outline-dark" href="products.html">Tiếp tục mua</a>
+        </div>
+
+        <div class="card-soft mb-4">
+          <div class="stepper">
+            <span class="step active">1. Giỏ hàng</span>
+            <span class="step">2. Thông tin</span>
+            <span class="step">3. Thanh toán</span>
+          </div>
+          <p class="text-muted mt-2 mb-0">
+            Kiểm tra kích cỡ, màu sắc và thông tin giao hàng trước khi thanh
+            toán.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="card-soft">
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead>
+                    <tr>
+                      <th>Sản phẩm</th>
+                      <th>Giá</th>
+                      <th>Số lượng</th>
+                      <th>Tổng</th>
+                      <th></th>
+                    </tr>
+                  </thead>
+                  <tbody data-cart-body>
+                    <tr>
+                      <td colspan="5">Đã tải...</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card-soft">
+              <h5>Tóm tắt đơn hàng</h5>
+              <div class="d-flex justify-content-between mt-3">
+                <span>Tạm tính</span>
+                <strong data-cart-summary>0đ</strong>
+              </div>
+              <p class="small text-muted mt-2">
+                Phí giao hàng và thuế tính lúc thanh toán.
+              </p>
+              <p class="small text-muted mb-0">
+                Đạt từ 3 triệu để nhận ưu đãi giao hàng.
+              </p>
+              <a class="btn btn-accent w-100 mt-3" href="checkout.html"
+                >Tiến hành thanh toán</a
+              >
+              
+            </div>
+            <div class="card-soft mt-4">
+              <h6>Mã giảm giá</h6>
+              <input type="text" class="form-control" placeholder="Nhập mã" />
+              <button class="btn btn-outline-dark w-100 mt-2">Áp dụng</button>
+            </div>
+            <div class="card-soft mt-4">
+              <h6>Ưu đãi mới</h6>
+              <img
+                src="../IMG/shoes1.jpg"
+                alt="Ưu đãi giỏ hàng"
+                class="w-100 rounded mt-2 media-cover"
+              />
+              <p class="small text-muted mt-2">
+                Giảm 10% cho đơn từ 3 triệu. Áp dụng đến 30/06.
+              </p>
+              <a class="btn btn-sm btn-outline-dark w-100" href="products.html"
+                >Xem sản phẩm áp dụng</a
+              >
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="card-soft">
+              <h5>Tùy chọn giao hàng</h5>
+              <div class="mt-3 d-grid gap-2">
+                <label
+                  class="d-flex justify-content-between align-items-center"
+                >
+                  <span>Tiêu chuẩn (2-4 ngày)</span>
+                  <span class="text-muted">Miễn phí</span>
+                </label>
+                <label
+                  class="d-flex justify-content-between align-items-center"
+                >
+                  <span>Nhanh (1-2 ngày)</span>
+                  <span class="text-muted">12.000đ</span>
+                </label>
+                <label
+                  class="d-flex justify-content-between align-items-center"
+                >
+                  <span>Trong ngày (nội thành)</span>
+                  <span class="text-muted">20.000đ</span>
+                </label>
+              </div>
+              <img
+                src="../IMG/store.jpg"
+                alt="Mô tả giao hàng"
+                class="w-100 rounded mt-3 media-cover"
+              />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card-soft">
+              <h5>Thanh toán an toàn</h5>
+              <p class="text-muted">
+                Bảo mật thanh toán và đối tác giao hàng uy tín.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge-soft">Visa</span>
+                <span class="badge-soft">Mastercard</span>
+                <span class="badge-soft">Momo</span>
+                <span class="badge-soft">ZaloPay</span>
+              </div>
+              <div class="d-flex flex-wrap gap-3 mt-3">
+                <img src="../IMG/shoes1.jpg" alt="Visa" class="payment-logo" />
+                <img
+                  src="../IMG/shoes2.webp"
+                  alt="Mastercard"
+                  class="payment-logo"
+                />
+                <img src="../IMG/shoes3.jpg" alt="Momo" class="payment-logo" />
+                <img
+                  src="../IMG/shoes4.jpg"
+                  alt="ZaloPay"
+                  class="payment-logo"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <p class="section-label">Cam kết</p>
+            <h2>Dịch vụ dành cho bạn</h2>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card-soft h-100">
+              <img
+                src="../IMG/store.jpg"
+                alt="Giao hàng nhanh"
+                width="48"
+                height="48"
+                class="media-icon"
+              />
+              <h6 class="mt-3">Giao hàng nhanh</h6>
+              <p class="text-muted">Giao hàng nội thành trong 24h.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-soft h-100">
+              <img
+                src="../IMG/shoes5.webp"
+                alt="Đổi trả dễ dàng"
+                width="48"
+                height="48"
+                class="media-icon"
+              />
+              <h6 class="mt-3">Đổi trả dễ dàng</h6>
+              <p class="text-muted">Hỗ trợ đổi trả trong 7 ngày.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-soft h-100">
+              <img
+                src="../IMG/shoes6.jpg"
+                alt="Hỗ trợ 24/7"
+                width="48"
+                height="48"
+                class="media-icon"
+              />
+              <h6 class="mt-3">Hỗ trợ 24/7</h6>
+              <p class="text-muted">Chat nhanh để được tư vấn size.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <p class="section-label">Gợi ý cho bạn</p>
+            <h2>Sản phẩm nên xem</h2>
+          </div>
+        </div>
+        <div id="cartReco" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div
+                  class="col-md-4"
+                  data-product-card
+                  data-product
+                  data-id="sku-006"
+                  data-name="Street Canvas"
+                  data-price="2050000"
+                  data-image="../IMG/shoes2.webp"
+                >
+                  <div class="product-card">
+                    <img src="../IMG/shoes2.webp" alt="Street Canvas" />
+                    <h6 class="mt-3">Street Canvas</h6>
+                    <p class="text-muted">Cổ điển, dễ phối đồ</p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <span class="price">2.050.000đ</span>
+                      <button
+                        class="btn btn-sm btn-outline-dark"
+                        data-add-to-cart
+                      >
+                        Thêm vào giỏ
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-md-4"
+                  data-product-card
+                  data-product
+                  data-id="sku-002"
+                  data-name="Metro Rise"
+                  data-price="2590000"
+                  data-image="../IMG/shoes5.webp"
+                >
+                  <div class="product-card">
+                    <img src="../IMG/shoes5.webp" alt="Metro Rise" />
+                    <h6 class="mt-3">Metro Rise</h6>
+                    <p class="text-muted">Phố thị, cá tính</p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <span class="price">2.590.000đ</span>
+                      <button
+                        class="btn btn-sm btn-outline-dark"
+                        data-add-to-cart
+                      >
+                        Thêm vào giỏ
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-md-4"
+                  data-product-card
+                  data-product
+                  data-id="sku-003"
+                  data-name="Daybreak"
+                  data-price="2190000"
+                  data-image="../IMG/shoes6.jpg"
+                >
+                  <div class="product-card">
+                    <img src="../IMG/shoes6.jpg" alt="Daybreak" />
+                    <h6 class="mt-3">Daybreak</h6>
+                    <p class="text-muted">Đệm êm cho bước dài</p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <span class="price">2.190.000đ</span>
+                      <button
+                        class="btn btn-sm btn-outline-dark"
+                        data-add-to-cart
+                      >
+                        Thêm vào giỏ
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div
+                  class="col-md-4"
+                  data-product-card
+                  data-product
+                  data-id="sku-004"
+                  data-name="Studio Flow"
+                  data-price="2390000"
+                  data-image="../IMG/shoes1.jpg"
+                >
+                  <div class="product-card">
+                    <img src="../IMG/shoes1.jpg" alt="Studio Flow" />
+                    <h6 class="mt-3">Studio Flow</h6>
+                    <p class="text-muted">Ổn định, dễ tập luyện</p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <span class="price">2.390.000đ</span>
+                      <button
+                        class="btn btn-sm btn-outline-dark"
+                        data-add-to-cart
+                      >
+                        Thêm vào giỏ
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-md-4"
+                  data-product-card
+                  data-product
+                  data-id="sku-005"
+                  data-name="Trail Fade"
+                  data-price="2790000"
+                  data-image="../IMG/shoes3.jpg"
+                >
+                  <div class="product-card">
+                    <img src="../IMG/shoes3.jpg" alt="Trail Fade" />
+                    <h6 class="mt-3">Trail Fade</h6>
+                    <p class="text-muted">Bám tốt trên địa hình</p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <span class="price">2.790.000đ</span>
+                      <button
+                        class="btn btn-sm btn-outline-dark"
+                        data-add-to-cart
+                      >
+                        Thêm vào giỏ
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-md-4"
+                  data-product-card
+                  data-product
+                  data-id="sku-007"
+                  data-name="Pulse Flex"
+                  data-price="2890000"
+                  data-image="../IMG/shoes4.jpg"
+                >
+                  <div class="product-card">
+                    <img src="../IMG/shoes4.jpg" alt="Pulse Flex" />
+                    <h6 class="mt-3">Pulse Flex</h6>
+                    <p class="text-muted">Đàn hồi tốt</p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <span class="price">2.890.000đ</span>
+                      <button
+                        class="btn btn-sm btn-outline-dark"
+                        data-add-to-cart
+                      >
+                        Thêm vào giỏ
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#cartReco"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#cartReco"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5>USTEPUP</h5>
+            <p>Giày êm ái, đi thật dễ.</p>
+          </div>
+          <div class="col-md-2">
+            <h6>Mua sắm</h6>
+            <ul class="list-unstyled">
+              <li><a href="products.html">Tất cả sản phẩm</a></li>
+              <li><a href="product.html">Nổi bật</a></li>
+              <li><a href="cart.html">Giỏ hàng</a></li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <h6>Thương hiệu</h6>
+            <ul class="list-unstyled">
+              <li><a href="about.html">Giới thiệu</a></li>
+              <li><a href="contact.html">Liên hệ</a></li>
+              <li><a href="login.html">Tài khoản</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Hỗ trợ</h6>
+            <p>Thứ 2 - Thứ 6: 9:00 - 18:00</p>
+            <p>support@ustepup.com</p>
+          </div>
+        </div>
+        <div class="text-center mt-4 small">
+          2026 USTEPUP. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/jquery.min.js"></script>
+    <script src="../JS/bootstrap.bundle.min.js"></script>
+    <script src="../JS/products-data.js"></script>
+    <script src="../JS/main.js"></script>
+  </body>
+</html>
